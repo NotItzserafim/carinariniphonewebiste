@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CarinariniPhone | Experience the Future</title>
+    <meta
+      name="description"
+      content="Discover the CarinariniPhone, a visionary smartphone crafted for those who demand excellence."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#eff6ff',
+                100: '#dbeafe',
+                200: '#bfdbfe',
+                300: '#93c5fd',
+                400: '#60a5fa',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+                800: '#1e40af',
+                900: '#1e3a8a',
+              },
+            },
+            fontFamily: {
+              display: ['Poppins', 'system-ui', 'sans-serif'],
+              body: ['Inter', 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-950 text-white font-body">
+    <div class="relative min-h-screen overflow-hidden">
+      <video
+        class="absolute inset-0 w-full object-cover"
+        src="/Comp 2.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+      ></video>
+      <div class="absolute inset-0 bg-slate-950/70 backdrop-blur-sm"></div>
+
+      <header class="relative z-20">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
+          <a class="flex items-center gap-2 text-lg font-display font-semibold" href="#hero">
+            <span class="rounded-full bg-brand-500/20 p-2">
+              <span class="block h-2 w-2 rounded-full bg-brand-400"></span>
+            </span>
+            CarinariniPhone
+          </a>
+          <div class="hidden items-center gap-6 text-sm font-medium md:flex">
+            <a class="transition hover:text-brand-200" href="#features">Features</a>
+            <a class="transition hover:text-brand-200" href="#specs">Specifications</a>
+            <a class="transition hover:text-brand-200" href="#pricing">Pricing</a>
+            <a class="transition hover:text-brand-200" href="#contact">Contact</a>
+          </div>
+          <a
+            class="rounded-full bg-brand-500 px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-brand-500/40 transition hover:bg-brand-400"
+            href="#pricing"
+          >
+            Pre-order
+          </a>
+        </nav>
+      </header>
+
+      <main class="relative z-10" id="hero">
+        <section class="mx-auto flex min-h-[80vh] max-w-6xl flex-col justify-center gap-10 px-6 py-16 text-center md:text-left">
+          <div class="max-w-3xl">
+            <p class="mb-4 text-xs uppercase tracking-[0.35em] text-brand-200">
+              The future in your hands
+            </p>
+            <h1 class="font-display text-4xl font-semibold leading-tight md:text-6xl">
+              Meet the CarinariniPhone
+            </h1>
+            <p class="mt-6 text-lg text-slate-200">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque luctus fermentum ex, id laoreet risus dignissim sed. Suspendisse et ipsum auctor, viverra lectus sit amet, pharetra eros.
+            </p>
+          </div>
+          <div class="flex flex-col items-center gap-4 md:flex-row md:gap-6">
+            <a
+              href="#pricing"
+              class="flex items-center gap-2 rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-brand-400"
+            >
+              Buy the CarinariniPhone
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="m13 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+            <a
+              href="#specs"
+              class="rounded-full border border-white/40 px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition hover:border-white"
+            >
+              Explore the specs
+            </a>
+          </div>
+        </section>
+
+        <section id="features" class="bg-slate-950/90">
+          <div class="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-3">
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur">
+              <h3 class="font-display text-xl font-semibold">Cinematic Display</h3>
+              <p class="mt-4 text-sm text-slate-300">
+                Experience a 6.9&quot; Super Lumina display with adaptive 1Hz-240Hz refresh for searing brightness and silky smooth motion.
+              </p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur">
+              <h3 class="font-display text-xl font-semibold">All-day Power</h3>
+              <p class="mt-4 text-sm text-slate-300">
+                Dual-cell graphene battery paired with NeuralCharge 70W keeps CarinariniPhone ready from sunrise to starlight.
+              </p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur">
+              <h3 class="font-display text-xl font-semibold">Pro-grade Camera</h3>
+              <p class="mt-4 text-sm text-slate-300">
+                Capture impossible color with a 108MP sensor and f/1.2 aperture that turns any moment into a masterpiece.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="specs" class="bg-white text-slate-900">
+          <div class="mx-auto max-w-6xl px-6 py-16">
+            <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+              <div>
+                <h2 class="font-display text-3xl font-semibold">Specifications</h2>
+                <p class="mt-2 text-sm text-slate-600">
+                  Crafted for creators and dreamers with hardware tuned for effortless performance.
+                </p>
+              </div>
+              <a
+                href="#pricing"
+                class="inline-flex items-center gap-2 rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-700"
+              >
+                Secure yours today
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M5 12h14" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="m13 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </a>
+            </div>
+            <div class="mt-10 grid gap-8 md:grid-cols-2">
+              <div class="space-y-4">
+                <div class="flex items-start justify-between border-b border-slate-200 pb-4">
+                  <span class="font-medium">Chipset</span>
+                  <span class="text-slate-600">Carinarini NeuroCore X1 (4nm)</span>
+                </div>
+                <div class="flex items-start justify-between border-b border-slate-200 pb-4">
+                  <span class="font-medium">Memory</span>
+                  <span class="text-slate-600">12GB / 18GB LPDDR5X</span>
+                </div>
+                <div class="flex items-start justify-between border-b border-slate-200 pb-4">
+                  <span class="font-medium">Storage</span>
+                  <span class="text-slate-600">256GB / 512GB / 1TB UFS 4.0</span>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="flex items-start justify-between border-b border-slate-200 pb-4">
+                  <span class="font-medium">Camera System</span>
+                  <span class="text-slate-600">108MP main, 48MP ultra-wide, 12MP telephoto</span>
+                </div>
+                <div class="flex items-start justify-between border-b border-slate-200 pb-4">
+                  <span class="font-medium">Battery</span>
+                  <span class="text-slate-600">5200mAh dual-cell, 70W wired / 40W wireless</span>
+                </div>
+                <div class="flex items-start justify-between border-b border-slate-200 pb-4">
+                  <span class="font-medium">Durability</span>
+                  <span class="text-slate-600">IP68 water resistance, CeramicShield 2.0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="pricing" class="bg-slate-950/95">
+          <div class="mx-auto max-w-6xl px-6 py-16">
+            <div class="text-center">
+              <h2 class="font-display text-3xl font-semibold">Choose your CarinariniPhone</h2>
+              <p class="mt-3 text-sm text-slate-300">
+                Pre-order now and receive complimentary CarinariniTone earbuds with every device.
+              </p>
+            </div>
+            <div class="mt-12 grid gap-8 md:grid-cols-3">
+              <article class="flex flex-col rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur">
+                <h3 class="text-lg font-semibold">Essential</h3>
+                <p class="mt-1 text-sm text-slate-300">256GB storage · 12GB memory</p>
+                <p class="mt-6 text-4xl font-bold">$1,099</p>
+                <ul class="mt-6 grow space-y-3 text-sm text-slate-300">
+                  <li>• NeuralCore X1 performance</li>
+                  <li>• NightSight Pro camera suite</li>
+                  <li>• 2-year Carinarini Care</li>
+                </ul>
+                <a
+                  class="mt-8 inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-900 transition hover:bg-slate-200"
+                  href="#pricing"
+                  data-open-modal
+                  data-variant="Essential"
+                >
+                  Reserve Essential
+                </a>
+              </article>
+              <article class="flex flex-col rounded-3xl border border-brand-400/40 bg-brand-500/10 p-8 backdrop-blur">
+                <span class="w-fit rounded-full bg-brand-400/30 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand-100">
+                  Best Value
+                </span>
+                <h3 class="mt-4 text-lg font-semibold">Pro</h3>
+                <p class="mt-1 text-sm text-brand-100">512GB storage · 18GB memory</p>
+                <p class="mt-6 text-4xl font-bold">$1,299</p>
+                <ul class="mt-6 grow space-y-3 text-sm text-brand-50">
+                  <li>• Everything in Essential</li>
+                  <li>• UltraGlass macro lens kit</li>
+                  <li>• 3-year Carinarini Care Premier</li>
+                </ul>
+                <a
+                  class="mt-8 inline-flex items-center justify-center rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-400"
+                  href="#pricing"
+                  data-open-modal
+                  data-variant="Pro"
+                >
+                  Reserve Pro
+                </a>
+              </article>
+              <article class="flex flex-col rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur">
+                <h3 class="text-lg font-semibold">Ultra</h3>
+                <p class="mt-1 text-sm text-slate-300">1TB storage · 18GB memory</p>
+                <p class="mt-6 text-4xl font-bold">$1,499</p>
+                <ul class="mt-6 grow space-y-3 text-sm text-slate-300">
+                  <li>• Exclusive Cosmos Black finish</li>
+                  <li>• Immersive AR headset bundle</li>
+                  <li>• 3-year Carinarini Care Elite</li>
+                </ul>
+                <a
+                  class="mt-8 inline-flex items-center justify-center rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white transition hover:border-white"
+                  href="#pricing"
+                  data-open-modal
+                  data-variant="Ultra"
+                >
+                  Reserve Ultra
+                </a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="bg-white text-slate-900">
+          <div class="mx-auto max-w-6xl px-6 py-16">
+            <div class="grid gap-10 md:grid-cols-3">
+              <div class="md:col-span-1">
+                <h2 class="font-display text-3xl font-semibold">Loved by innovators</h2>
+                <p class="mt-3 text-sm text-slate-600">
+                  Creators, athletes, and storytellers trust CarinariniPhone to keep pace with lives lived at full speed.
+                </p>
+              </div>
+              <div class="md:col-span-2 space-y-6">
+                <blockquote class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                  <p class="text-sm text-slate-700">
+                    “CarinariniPhone has redefined mobile cinematography for us. The dynamic range is insane, and the neural editing features cut hours off our workflow.”
+                  </p>
+                  <footer class="mt-4 text-xs font-semibold uppercase tracking-wide text-slate-500">
+                    Mira Solis · Director, Halo Studios
+                  </footer>
+                </blockquote>
+                <blockquote class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                  <p class="text-sm text-slate-700">
+                    “Battery life finally matches my travel schedule. I’m in three time zones a week and this is the first phone that never quits.”
+                  </p>
+                  <footer class="mt-4 text-xs font-semibold uppercase tracking-wide text-slate-500">
+                    Alex Chen · Global Sports Analyst
+                  </footer>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="bg-slate-950/95">
+          <div class="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-2">
+            <div>
+              <h2 class="font-display text-3xl font-semibold">Join the launch wave</h2>
+              <p class="mt-3 text-sm text-slate-300">
+                Leave your email to lock in your pre-order invitation and receive early access to limited edition accessories.
+              </p>
+              <div class="mt-6 flex items-center gap-6">
+                <div>
+                  <p class="text-3xl font-bold text-brand-300">98%</p>
+                  <p class="text-xs uppercase tracking-wide text-slate-400">Customer satisfaction</p>
+                </div>
+                <div>
+                  <p class="text-3xl font-bold text-brand-300">72k</p>
+                  <p class="text-xs uppercase tracking-wide text-slate-400">Pre-orders globally</p>
+                </div>
+              </div>
+            </div>
+            <form class="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur">
+              <div class="grid gap-4">
+                <label class="text-xs font-semibold uppercase tracking-wide text-slate-300" for="name">Full name</label>
+                <input
+                  class="rounded-xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-500/40"
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="Alex Solaris"
+                  required
+                />
+                <label class="text-xs font-semibold uppercase tracking-wide text-slate-300" for="email">Email address</label>
+                <input
+                  class="rounded-xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-500/40"
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
+                <label class="text-xs font-semibold uppercase tracking-wide text-slate-300" for="variant">Preferred variant</label>
+                <select
+                  class="rounded-xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-white focus:border-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-500/40"
+                  id="variant"
+                  name="variant"
+                >
+                  <option class="bg-slate-900 text-white" value="Essential">Essential</option>
+                  <option class="bg-slate-900 text-white" value="Pro">Pro</option>
+                  <option class="bg-slate-900 text-white" value="Ultra">Ultra</option>
+                </select>
+                <button
+                  class="mt-4 inline-flex items-center justify-center rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-brand-400"
+                  type="submit"
+                >
+                  Request invite
+                </button>
+                <p class="text-xs text-slate-400">
+                  We respect your inbox. Expect curated launch updates, nothing more.
+                </p>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <div
+        id="orderModal"
+        class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/90 px-6"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="orderModalTitle"
+      >
+        <div class="relative max-w-md rounded-3xl border border-white/10 bg-slate-900/95 p-8 text-center shadow-2xl backdrop-blur">
+          <button
+            class="absolute right-4 top-4 rounded-full border border-white/10 bg-white/10 p-2 text-white transition hover:bg-white/20"
+            aria-label="Close"
+            type="button"
+            data-close-modal
+          >
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+          <h3 id="orderModalTitle" class="font-display text-2xl font-semibold text-white">
+            CarinariniPhone is on the way!
+          </h3>
+          <p id="modalMessage" class="mt-3 text-sm text-slate-300">
+            Your CarinariniPhone is on your way! Get ready for liftoff.
+          </p>
+          <img
+            class="mt-6 h-48 w-full rounded-2xl object-cover"
+            src="https://images.stockcake.com/public/9/0/0/900ca585-62ce-44f5-8345-85faaa60a0b0_large/amused-monkey-face-stockcake.jpg"
+            alt="Excited monkey celebrating the delivery"
+            loading="lazy"
+          />
+          <button
+            class="mt-6 inline-flex items-center justify-center rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-brand-400"
+            type="button"
+            data-close-modal
+          >
+            Awesome!
+          </button>
+        </div>
+      </div>
+
+      <footer class="relative z-10 border-t border-white/10 bg-slate-950/90">
+        <div class="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-8 text-sm text-slate-400 md:flex-row md:items-center md:justify-between">
+          <p>© <span id="year"></span> Carinarini Labs. All rights reserved.</p>
+          <div class="flex flex-wrap items-center gap-4">
+            <a class="transition hover:text-white" href="#features">Features</a>
+            <a class="transition hover:text-white" href="#specs">Specifications</a>
+            <a class="transition hover:text-white" href="#pricing">Pricing</a>
+            <a class="transition hover:text-white" href="#contact">Contact</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const orderModal = document.getElementById('orderModal');
+      const modalMessage = document.getElementById('modalMessage');
+      const modalOpeners = document.querySelectorAll('[data-open-modal]');
+      const modalClosers = document.querySelectorAll('[data-close-modal]');
+
+      const showModal = (variant) => {
+        const variantText = variant
+          ? `Your CarinariniPhone ${variant} is on your way!`
+          : 'Your CarinariniPhone is on your way!';
+        modalMessage.textContent = variantText;
+        orderModal.classList.remove('hidden');
+        orderModal.classList.add('flex');
+        document.body.classList.add('overflow-hidden');
+      };
+
+      const hideModal = () => {
+        orderModal.classList.add('hidden');
+        orderModal.classList.remove('flex');
+        document.body.classList.remove('overflow-hidden');
+      };
+
+      modalOpeners.forEach((button) => {
+        button.addEventListener('click', (event) => {
+          event.preventDefault();
+          showModal(button.dataset.variant);
+        });
+      });
+
+      modalClosers.forEach((button) => {
+        button.addEventListener('click', hideModal);
+      });
+
+      orderModal.addEventListener('click', (event) => {
+        if (event.target === orderModal) {
+          hideModal();
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !orderModal.classList.contains('hidden')) {
+          hideModal();
+        }
+      });
+    </script>
+  </body>
+</html>
